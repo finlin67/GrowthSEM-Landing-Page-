@@ -1,5 +1,5 @@
 import React from 'react';
-import CampaignTile from './components/CampaignTile';
+import GrowthSEMTile from './components/GrowthSEMTile';
 import { 
   BarChart3, 
   Search, 
@@ -81,7 +81,7 @@ export default function App() {
             </div>
 
             {/* Injected Visualization Component */}
-            <CampaignTile />
+            <GrowthSEMTile />
             
           </div>
         </main>
